@@ -1,0 +1,116 @@
+ /* STYLE SECTIONING TAGS */
+body {
+  font-family: "Copperplate", fantasy;
+  margin: 2em;
+}
+
+body {
+background-image: url(assets/clouds.jpg);
+text-align: center;
+object-fit: cover;
+background-size: cover;
+background-repeat: no-repeat;
+max-width: auto;
+max-height: auto%;
+}
+
+
+/* STYLE TEXT */
+h1 {
+  font-family: "Copperplate", fantasy;
+  color: #b3005f;
+  font-size: 2rem;
+  font-weight: bold;
+  text-shadow: 4px 1px 1px #ffd599;
+
+}
+
+p {
+  font-family: "Copperplate", fantasy;
+  color: #b3005f;
+  font-weight: bold;
+  text-shadow: 4px 1px 1px #ffd599;
+}
+
+h2 {
+  margin-top: 2em; 
+  font-family: "Copperplate", fantasy;
+  color: #7a0035;
+  font-weight: bold;
+  text-shadow: 1px 1px 1px #430047;
+
+  
+}
+
+/* STYLE FLEX CONTAINER */
+.question {
+  display: flex;
+  /* uncomment the next line to center the questions and answers */
+ justify-content: center; 
+  margin-top: 2em;
+  
+}
+  
+/* STYLE FLEX ITEM */
+.answer-choice {
+  margin: 5px;
+}
+
+/* STYLE IMAGES */
+.answer-choice img {
+  width: 100%;
+  max-width: 250px;
+  height: auto;
+}
+
+/* STYLE BUTTON */
+button { 
+  margin-top: 5px;
+  color: #cd3285;
+  background-color: #fbd5d5;
+  font-family: "Copperplate", fantasy;
+  font-weight: bold;
+  font-size: 15px;
+  border-radius: 10px;
+  overflow: hidden;
+  border-color: #cd3285; 
+  margin-top: 5px;
+  width: 90%;
+  max-width: 300px;
+  height: auto;
+  padding: 1em;
+
+}
+
+#restart {
+  height: 50px;
+  width: 300px;
+  
+}
+
+.change {
+
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+
+}
+
+.exel {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+  
+}
+
+.last {
+  font-family: "Copperplate", fantasy;
+  color: #7a0035;
+  text-shadow: 1px 1px 1px #430047;
+  
+}
+
+button:hover {
+  background-color: #f0b1b1;
+  }
+}
